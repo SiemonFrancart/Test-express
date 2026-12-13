@@ -43,7 +43,7 @@ export async function insertSprookjes() {
     },
   ];
   const options = { ordered: true };
-  const result = await sprookjesData.insertMany(data, options);
+  //const result = await sprookjesData.insertMany(data, options);
 }
 
 export async function disconnectFromMongoDB() {
@@ -69,7 +69,6 @@ app.listen(port, () => {
 // calling functions
 try {
   connectToMongoDB();
-  // insertSprookjes();
 } catch (error) {
   console.log(error);
 }
