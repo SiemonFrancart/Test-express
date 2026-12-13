@@ -25,25 +25,31 @@ export async function insertSprookjes() {
   const data = [
     {
       id: 1,
-      title: "Hans en Grietje",
-      image: "/Hans_en_grietje.jpg",
-      creatorName: "Priscilla Onya Sheka",
+      title: "De jeneverboom",
+      creatorName: "Lars Chokier",
+      link: "https://ehb-mct.github.io/WebEnMobile1-InteractiefSprookje-LarsChokier/",
     },
     {
       id: 2,
       title: "De wolf en de 7 Geitjes",
-      image: "/De_Wolf_en_7geitjes.jpg",
       creatorName: "Alexander De Loecker",
+      link: "https://ehb-mct.github.io/Web-MobileI_Sprookje_AlexanderDeLoecker/",
     },
     {
       id: 3,
+      title: "Het Lelijke eend",
+      creatorName: "Nawfel Amechrouk",
+      link: "https://ehb-mct.github.io/Web-Mobile1-Milestone-NawfelAmechrouk/",
+    },
+    {
+      id: 4,
       title: "Rapunzel",
-      image: "/Rapunzel.jpg",
       creatorName: "Nisrine Assarar",
+      link: "https://ehb-mct.github.io/WebMobile-Milestone-nisrineassarar/#/rapunzel",
     },
   ];
   const options = { ordered: true };
-  //const result = await sprookjesData.insertMany(data, options);
+  // const result = await sprookjesData.insertMany(data, options);
 }
 
 export async function disconnectFromMongoDB() {
